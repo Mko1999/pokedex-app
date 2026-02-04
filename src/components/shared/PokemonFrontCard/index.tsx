@@ -6,11 +6,10 @@ import { PokemonFrontCardProps } from "./types";
 
 import { Image } from "../../shared";
 import { Types } from "../../../types";
-import { getBeautifulID, getID } from "../../../utils";
+import { getBeautifulID, getPokemonImageUrl } from "../../../utils";
 
 const PokemonFrontCard: React.FC<PokemonFrontCardProps> = ({ pokemon, id }) => {
-  const idString = getID(id);
-  const imageSrc = `https://assets.pokemon.com/assets/cms2/img/pokedex/detail/${idString}.png`;
+  const imageSrc = getPokemonImageUrl(id);
   const pokemonID = getBeautifulID(id);
 
   const pokemonType = pokemon.types.map((type: Types) => type.type.name);

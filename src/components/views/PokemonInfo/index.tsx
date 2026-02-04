@@ -5,7 +5,7 @@ import styles from "./PokemonInfo.module.scss";
 import { PokemonInfoProps } from "./types";
 
 import redArrow from "../../../assets/redArrow.png";
-import { meterToFeet, kgToPound, getID } from "../../../utils";
+import { meterToFeet, kgToPound, getPokemonImageUrl } from "../../../utils";
 import { Image } from "../../shared";
 
 const PokemonInfo: React.FC<PokemonInfoProps> = ({
@@ -18,8 +18,7 @@ const PokemonInfo: React.FC<PokemonInfoProps> = ({
   baseXP,
   order,
 }) => {
-  const idString = getID(id);
-  const imageSrc = `https://assets.pokemon.com/assets/cms2/img/pokedex/detail/${idString}.png`;
+  const imageSrc = getPokemonImageUrl(id);
 
   const typeRenderer = types.map(({ slot, type }) => {
     return (

@@ -1,4 +1,4 @@
-export { getID, getBeautifulID } from "./getID";
+export { getID, getBeautifulID, getPokemonImageUrl } from "./getID";
 export { getPaginationRange } from "./getRange";
 export { default as api, axios } from "./axios";
 export { meterToFeet, kgToPound } from "./converter";
